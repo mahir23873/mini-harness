@@ -1,6 +1,6 @@
 # Mini Benchmark Harness
 
-A small Python script that times a command several times and saves the results as JSON.
+A PYTHON script that times a command several times and saves the results as JSON.
 
 ## Run
 python bench_mark.py
